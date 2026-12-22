@@ -5,6 +5,11 @@ Historial de versiones del skill `codigo-civil-formulacion-juridica`. Las versio
 ---
 
 
+## [Sin publicar] — Política de seguridad
+
+- Añadido `SECURITY.md`: cómo comunicar una vulnerabilidad de forma privada y sin adjuntar casos reales.
+- Cambio preparado con asistencia de IA (Claude Code, Anthropic); pendiente de revisión humana.
+
 ## [Sin publicar] — Apache 2.0
 
 - Sustituida CC BY 4.0 por Apache-2.0 para el material original de esta revisión, a petición del titular; conservados los permisos de las versiones anteriores y los PDF históricos.
