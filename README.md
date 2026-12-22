@@ -309,6 +309,7 @@ codigo-civil-formulacion-juridica/
 ├── NOTICE                   # Autoría, avisos y alcance de la licencia
 ├── README.md                # Este archivo
 ├── CHANGELOG.md             # Historial de versiones
+├── SECURITY.md              # Cómo comunicar una vulnerabilidad
 ├── .gitignore
 └── tests/
     ├── test-A-vicios-caducidad.md
